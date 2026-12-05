@@ -5,3 +5,5 @@
 参考流程https://github.com/Hoper-J/AI-Guide-and-Demos-zh_CN
 
 与大模型对话链接https://chat.deepseek.com/share/s6qs6m32s5l8qipdh2
+
+kaggle复现链接https://www.kaggle.com/code/innocencevow/notebook724578a79f
